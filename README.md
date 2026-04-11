@@ -1,9 +1,10 @@
 <h1 align="center">Hi 👋, I'm Nitin Mehra</h1>
-<h3 align="center">Backend-focused developer who loves solving real-world problems.</h3>
-  
+<h3 align="center">Backend-focused developer who loves solving real-world problems.</h3> 
+
 ---
 
 ## 💫 About Me
+
 
 <h3>
 Hey, I’m Nitin Mehra 👋 I love building things with Python, Java, and C/C++. Whether it’s solving tricky problems, experimenting with AI ideas, or crafting clean backend systems, I’m always up for a challenge. I enjoy turning complex logic into simple, working solutions — that’s the fun part for me. 
