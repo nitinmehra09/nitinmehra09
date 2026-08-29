@@ -1,7 +1,10 @@
-<h1 align="center">Hi 👋, I'm Nitin Mehra</h1>
-<h3 align="center">Backend-focused developer who loves solving real-world problems.</h3> 
+<a href="https://github.com/nitinmehra09">
+  <img
+    width="100%"
+    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,2,5,20,30&height=260&section=header&text=Nitin%20Mehra&fontSize=90&fontAlignY=38&fontColor=ffffff&animation=fadeIn&desc=Backend-focused%20developer%20who%20loves%20solving%20real-world%20problems&descSize=22&descAlignY=62"
+  />
+</a>
 
----
 
 ## 💫 About Me
 
@@ -70,43 +73,97 @@ When I’m not coding, you’ll probably find me listening to music, gaming, or 
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ---
-
 # 🚀 Featured Projects
 
-## 🩸 Blood Bank Web Application
+<table>
+<tr>
 
-A web-based **Blood Bank Management System** to streamline donation, requests, and inventory.
+<td width="50%" valign="top">
 
-**Tech:** Java, JSP, Servlets, MySQL  
+<h2 align="center">🩸 Blood Bank Web Application</h2>
 
-**Features:**
+<p align="center">
+  <a href="https://github.com/nitinmehra09/blood-bank-webapp">
+    <img
+      src="https://github-readme-stats.vercel.app/api/pin/?username=nitinmehra09&repo=blood-bank-webapp&theme=dark&hide_border=true"
+      width="95%"
+    />
+  </a>
+</p>
 
-- 🏥 Donor & recipient management  
-- 🔍 Blood group search  
-- 📦 Real-time stock management  
-- 🔐 Role-based authentication  
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JSP-F29111?style=flat-square&logo=java&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-00758F?style=flat-square&logo=mysql&logoColor=white"/>
+</p>
 
-🔗 Repository:  
-https://github.com/nitinmehra09/blood-bank-webapp
+<p align="center">
+  <b>Blood Bank Management System</b>
+</p>
 
----
+<p align="center">
+  A web-based platform for managing blood donors,
+  recipients, blood requests, and inventory efficiently.
+</p>
 
-## 📚 NextGen Library System
+<p align="center">
+  🏥 Donor Management &nbsp; • &nbsp;
+  🔍 Blood Search &nbsp; • &nbsp;
+  📦 Stock Management
+</p>
 
-Modern and interactive **Library Management Interface**.
+<p align="center">
+  <a href="https://github.com/nitinmehra09/blood-bank-webapp">
+    ⭐ View Repository
+  </a>
+</p>
 
-**Tech:** HTML, CSS, JavaScript  
+</td>
 
-**Features:**
+<td width="50%" valign="top">
 
-- 📘 Book browsing  
-- 🔍 Instant JS search  
-- 👥 Member & records section  
-- 🎨 Clean responsive UI  
+<h2 align="center">📚 NextGen Library System</h2>
 
-🔗 Repository:  
-https://github.com/nitinmehra09/NextGen-Library-System
+<p align="center">
+  <a href="https://github.com/nitinmehra09/NextGen-Library-System">
+    <img
+      src="https://github-readme-stats.vercel.app/api/pin/?username=nitinmehra09&repo=NextGen-Library-System&theme=dark&hide_border=true"
+      width="95%"
+    />
+  </a>
+</p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+</p>
+
+<p align="center">
+  <b>Modern Library Management Interface</b>
+</p>
+
+<p align="center">
+  Interactive library interface with book browsing,
+  instant search, member management, and responsive UI.
+</p>
+
+<p align="center">
+  📚 Book Browsing &nbsp; • &nbsp;
+  🔍 Instant Search &nbsp; • &nbsp;
+  🎨 Responsive UI
+</p>
+
+<p align="center">
+  <a href="https://github.com/nitinmehra09/NextGen-Library-System">
+    ⭐ View Repository
+  </a>
+</p>
+
+</td>
+
+</tr>
+</table>
 ---
 
 # 📊 GitHub Stats:
