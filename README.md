@@ -48,54 +48,79 @@ Lately I've been pulling AI and GenAI tooling into that mix too, mostly out of c
 
 ## Tech Stack
 
-**Languages**
+<p align="center"><sub>Things I use to build backend systems. Short list on purpose — everything here is something I've actually built with.</sub></p>
 
-<p align="left">
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-</p>
+<table>
+<tr>
 
-**Backend & APIs**
+<td width="33%" valign="top" align="center">
+<h3>Languages</h3>
+<img src="https://skillicons.dev/icons?i=java,py,js,cpp&perline=4" alt="Languages"/>
+<br><br>
+<sub><b>Daily driver:</b> Java<br>Also: Python · JavaScript · C++</sub>
+</td>
 
-<p align="left">
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white"/>
-<img src="https://img.shields.io/badge/Servlet-E76F00?style=for-the-badge&logo=java&logoColor=white"/>
-<img src="https://img.shields.io/badge/JSP-F29111?style=for-the-badge&logo=java&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST%20API-000000?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
-</p>
+<td width="33%" valign="top" align="center">
+<h3>Backend & APIs</h3>
+<img src="https://skillicons.dev/icons?i=spring,hibernate,maven&perline=4" alt="Backend"/>
+<br><br>
+<sub>Spring Boot · Spring Security · JPA<br>Servlets · JSP · REST APIs<br>JWT · OAuth 2.0 · WebSockets</sub>
+<br><br>
+<sub>Built: <a href="https://github.com/nitinmehra09/Mood-Journal-Application">Mood Journal</a> · <a href="https://github.com/nitinmehra09/RedditSearchEngine">Reddit Search Engine</a></sub>
+</td>
 
-**Databases**
+<td width="33%" valign="top" align="center">
+<h3>Data</h3>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,elasticsearch&perline=5" alt="Data"/>
+<br><br>
+<sub>Caching · Indexing · Query optimization</sub>
+<br><br>
+<sub>Built: Redis caching that cut API latency from ~500ms to under 10ms</sub>
+</td>
 
-<p align="left">
-<img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
-</p>
+</tr>
+<tr>
 
-**Frontend**
+<td width="33%" valign="top" align="center">
+<h3>AI Engineering</h3>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square"/>
+<img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square"/>
+<br>
+<sub>RAG · Embeddings · Vector Search<br>LLM APIs · AI Agents</sub>
+<br><br>
+<b>Trace · Evaluate · Validate</b><br>
+<sub>LLM observability · Guardrails · Structured output validation</sub>
+</td>
 
-<p align="left">
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-<img src="https://img.shields.io/badge/Shadcn%2FUI-000000?style=for-the-badge"/>
-</p>
+<td width="33%" valign="top" align="center">
+<h3>DevOps & Tools</h3>
+<img src="https://skillicons.dev/icons?i=docker,aws,githubactions,nginx,linux,git,github,postman,idea&perline=5" alt="DevOps and Tools"/>
+<br><br>
+<sub>Containers · CI/CD · Cloud basics (IAM, EC2, S3, RDS)</sub>
+</td>
 
-**Tools & DevOps**
+<td width="33%" valign="top" align="center">
+<h3>CS Fundamentals</h3>
+<sub>
+Data Structures & Algorithms<br>
+OOP · DBMS · Operating Systems<br>
+Computer Networks · Multithreading<br>
+System Design basics<br>
+JUnit · Mockito
+</sub>
+<br><br>
+<sub>Built: <a href="https://github.com/nitinmehra09/JavaHttpServer">HTTP server from raw sockets</a></sub>
+</td>
 
-<p align="left">
-<img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub%20Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+</tr>
+</table>
+
+<p align="center">
+<b>Currently learning:</b>
+<img src="https://img.shields.io/badge/System%20Design-0e75b6?style=flat-square"/>
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/>
 </p>
 
 <br>
